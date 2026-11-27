@@ -1,0 +1,7 @@
+ultralytics
+roboflow
+streamlit
+opencv-python-headless
+pillow
+pandas
+python-dotenv
