@@ -6,7 +6,7 @@ PPE items are present and show an annotated image with detection details.
 
 ## Live demo
 
-`[https://ppedetectionyolov8.streamlit.app/]`
+[PPE Detection YOLOv8](https://ppedetectionyolov8.streamlit.app/)
 
 ## What the app does
 
