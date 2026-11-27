@@ -6,14 +6,7 @@ PPE items are present and show an annotated image with detection details.
 
 ## Live demo
 
-**Status: not deployed yet.** Once the app is deployed, replace this line with
-its public URL, for example:
-
-`https://<your-app-name>.streamlit.app`
-
-Deploy it from the [Streamlit Community Cloud dashboard](https://share.streamlit.io/)
-by connecting the repository, setting `app.py` as the app file, and ensuring
-`models/best.pt` and `requirements.txt` are included.
+`[https://ppedetectionyolov8.streamlit.app/]`
 
 ## What the app does
 
@@ -94,10 +87,3 @@ in its metadata; see the dataset page for attribution and license details.
 ├── Train.ipynb
 └── requirements.txt
 ```
-
-## Limitations
-
-This is a computer-vision demo, not a certified workplace safety system.
-Detection quality can vary with image quality, lighting, occlusion, and
-similar-looking equipment. Do not rely on it as a substitute for safety
-procedures or qualified human inspection.
